@@ -1,0 +1,23 @@
+-- i18n/en.lua
+return {
+	title = "[ Reactor Control System ]",
+	mode_auto = "Mode: AUTO",
+	mode_manual = "Mode: MANUAL",
+	btn_auto = " AUTO ",
+	btn_manual = " MANUAL ",
+	btn_on = "  ON  ",
+	btn_off = " OFF  ",
+	lbl_energy = "Energy:",
+	lbl_reactor = "Reactor %d",
+	lbl_turbine = "Turbine %d",
+	lbl_rpm = "RPM: %.0f",
+	lbl_rods = "Rods: %d%%",
+	lbl_steam = "Steam: %d mb/t",
+	lbl_page = "Page %d / %d",
+	btn_prev = " << ",
+	btn_next = " >> ",
+	lbl_no_monitor = "No monitor found.",
+	lbl_no_reactor = "No reactor found.",
+	status_online = "[ONLINE]",
+	status_offline = "[OFFLINE]",
+}

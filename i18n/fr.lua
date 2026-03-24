@@ -1,0 +1,23 @@
+-- i18n/fr.lua
+return {
+	title = "[ Système de Contrôle Réacteur ]",
+	mode_auto = "Mode: AUTO",
+	mode_manual = "Mode: MANUEL",
+	btn_auto = " AUTO ",
+	btn_manual = " MANUEL ",
+	btn_on = "  ON  ",
+	btn_off = " OFF  ",
+	lbl_energy = "Énergie:",
+	lbl_reactor = "Réacteur %d",
+	lbl_turbine = "Turbine %d",
+	lbl_rpm = "RPM: %.0f",
+	lbl_rods = "Barres: %d%%",
+	lbl_steam = "Vapeur: %d mb/t",
+	lbl_page = "Page %d / %d",
+	btn_prev = " << ",
+	btn_next = " >> ",
+	lbl_no_monitor = "Aucun moniteur trouvé.",
+	lbl_no_reactor = "Aucun réacteur trouvé.",
+	status_online = "[EN LIGNE]",
+	status_offline = "[HORS LIGNE]",
+}
